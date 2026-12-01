@@ -1,0 +1,6 @@
+/.direnv
+
+# My input, not included.
+input.txt
+
+# Test input, included.
