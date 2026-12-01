@@ -1,10 +1,8 @@
 #!/usr/bin/env uiua
-Parse     ← ⊜⋕⊸(≠@\n)
-Frequency ← ⍆⍉⊟°⊚ ⊛⟜◴
-Product   ← /×≡⊣↙₃
-Solve₁    ← Product⇌Frequency
-Solve₂    ← Product Frequency
-Main      ← ∩&p⊃Solve₂Solve₁ Parse &fras
+Solve! ← /×≡⊣↙₃^0⍆⍉⊟°⊚ ⊛⟜◴
+Solve₁ ← Solve!⇌
+Solve₂ ← Solve!∘
+Main   ← ∩&p⊃Solve₂Solve₁ ⊜⋕⊸(≠@\n) &fras
 ≡Main↘₁&args
 
 ┌─╴test
